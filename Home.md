@@ -14,7 +14,7 @@ I have acquired experience in building functional and reactive platforms (CQRS/S
 - Automat description
 - then GSD....
 
-**Linked In** : https://www.linkedin.com/in/nhenin
+For more details : www.linkedin.com/in/nhenin
 
 ## Architecture
 
