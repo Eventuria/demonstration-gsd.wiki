@@ -11,6 +11,8 @@ I have acquired experience in building functional and reactive platforms (CQRS/S
 - As a founder employee (5 years), built from scratch a platform based on Command Query Responsibility Segregation (CQRS), Event-Sourcing, Staged-Event Driven Architecture (SEDA) and Functional Reactive Programming (FRP). A working end-to-end solution to acquire data from wearable devices to the backend, going through iOS devices using
      * a set of stages (message logs) and asynchronous events pushers (iOS, ReactiveCocoa)
      * a modular, reactive, non-blocking backend stack based on Scala, ReactiveMongo, Akka HTTP, Akka Streams 
+- Automat description
+- then GSD....
 
 **Linked In** : https://www.linkedin.com/in/nhenin
 
