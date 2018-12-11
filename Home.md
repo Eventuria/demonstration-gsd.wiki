@@ -4,9 +4,7 @@
 
 GSD  is a simple todo list made in Haskell over a CQRS | command sourcing architecture.
 
-## Author
-
-Hi, my Name is [Nicolas Henin](https://www.linkedin.com/in/nhenin/) and I'm Software Engineer :-) 
+## Author ([Nicolas Henin](https://www.linkedin.com/in/nhenin/))
 
 I have acquired experience in building functional and reactive platforms (CQRS/SEDA) in start up environnement, with a particular focus on expressing Domain Logic (Domain Driven Development - DDD) on distributed systems :
 
